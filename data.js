@@ -1,7 +1,7 @@
 /* 이 파일은 refresh.ps1 이 자동으로 만듭니다. 직접 고치지 마세요. */
 window.DASHBOARD_DATA = {
-    "generated_at":  "2026-12-02T00:08:02Z",
-    "generated_at_display":  "2026년 12월 2일 09:08 KST",
+    "generated_at":  "2026-12-02T03:41:09Z",
+    "generated_at_display":  "2026년 12월 2일 12:41 KST",
     "news_window_days":  30,
     "market":  [
                    {
@@ -12,26 +12,26 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "코스피",
                                          "code":  "KOSPI",
-                                         "value":  "5,428.72",
+                                         "value":  "5,319.96",
                                          "unit":  "",
-                                         "change":  "144.14",
+                                         "change":  "35.38",
                                          "change_unit":  "",
-                                         "ratio":  2.73,
+                                         "ratio":  0.67,
                                          "dir":  "up",
                                          "note":  "한국거래소",
-                                         "asof":  "2026.12.02 09:05"
+                                         "asof":  "2026.12.02 12:38"
                                      },
                                      {
                                          "name":  "코스닥",
                                          "code":  "KOSDAQ",
-                                         "value":  "747.30",
+                                         "value":  "732.82",
                                          "unit":  "",
-                                         "change":  "15.58",
+                                         "change":  "1.10",
                                          "change_unit":  "",
-                                         "ratio":  2.13,
+                                         "ratio":  0.15,
                                          "dir":  "up",
                                          "note":  "한국거래소",
-                                         "asof":  "2026.12.02 09:05"
+                                         "asof":  "2026.12.02 12:38"
                                      },
                                      {
                                          "name":  "다우존스",
@@ -84,26 +84,26 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "니케이 225",
                                          "code":  "N225",
-                                         "value":  "60,355.85",
+                                         "value":  "61,357.52",
                                          "unit":  "",
-                                         "change":  "0.00",
+                                         "change":  "1,001.67",
                                          "change_unit":  "",
-                                         "ratio":  0,
-                                         "dir":  "flat",
+                                         "ratio":  1.66,
+                                         "dir":  "up",
                                          "note":  "해외 지수 · 종가 기준",
-                                         "asof":  "2026.12.02 08:50"
+                                         "asof":  "2026.12.02 12:23"
                                      },
                                      {
                                          "name":  "항셍",
                                          "code":  "HSI",
-                                         "value":  "22,800.89",
+                                         "value":  "22,512.32",
                                          "unit":  "",
-                                         "change":  "-101.54",
+                                         "change":  "-288.57",
                                          "change_unit":  "",
-                                         "ratio":  -0.44,
+                                         "ratio":  -1.27,
                                          "dir":  "down",
                                          "note":  "해외 지수 · 종가 기준",
-                                         "asof":  "2026.12.01 16:08"
+                                         "asof":  "2026.12.02 11:23"
                                      }
                                  ]
                    },
@@ -115,50 +115,50 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "미국 USD",
                                          "code":  "USDKRW",
-                                         "value":  "1,326.00",
+                                         "value":  "1,327.80",
                                          "unit":  "원",
-                                         "change":  "3.00",
+                                         "change":  "1.20",
                                          "change_unit":  "",
-                                         "ratio":  -0.23,
+                                         "ratio":  -0.09,
                                          "dir":  "down",
                                          "note":  "하나은행 기준",
-                                         "asof":  "2026.12.02 09:02"
+                                         "asof":  "2026.12.02 12:34"
                                      },
                                      {
                                          "name":  "일본 JPY(100엔)",
                                          "code":  "JPYKRW100",
-                                         "value":  "824.73",
+                                         "value":  "826.23",
                                          "unit":  "원",
-                                         "change":  "1.53",
+                                         "change":  "0.03",
                                          "change_unit":  "",
-                                         "ratio":  -0.19,
+                                         "ratio":  0,
                                          "dir":  "down",
                                          "note":  "하나은행 기준",
-                                         "asof":  "2026.12.02 09:02"
+                                         "asof":  "2026.12.02 12:34"
                                      },
                                      {
                                          "name":  "유럽연합 EUR",
                                          "code":  "EURKRW",
-                                         "value":  "1,440.17",
+                                         "value":  "1,440.99",
                                          "unit":  "원",
-                                         "change":  "3.12",
+                                         "change":  "2.30",
                                          "change_unit":  "",
-                                         "ratio":  -0.22,
+                                         "ratio":  -0.16,
                                          "dir":  "down",
                                          "note":  "하나은행 기준",
-                                         "asof":  "2026.12.02 09:02"
+                                         "asof":  "2026.12.02 12:34"
                                      },
                                      {
                                          "name":  "중국 CNY",
                                          "code":  "CNYKRW",
-                                         "value":  "198.99",
+                                         "value":  "199.23",
                                          "unit":  "원",
-                                         "change":  "0.41",
+                                         "change":  "0.17",
                                          "change_unit":  "",
-                                         "ratio":  -0.21,
+                                         "ratio":  -0.09,
                                          "dir":  "down",
                                          "note":  "하나은행 기준",
-                                         "asof":  "2026.12.02 09:02"
+                                         "asof":  "2026.12.02 12:34"
                                      }
                                  ]
                    },
@@ -194,38 +194,38 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "국고채 3년",
                                          "code":  "KTB3Y",
-                                         "value":  "3.687",
+                                         "value":  "3.752",
                                          "unit":  "%",
-                                         "change":  "0.015",
+                                         "change":  "0.065",
                                          "change_unit":  "%p",
                                          "ratio":  null,
                                          "dir":  "up",
                                          "note":  "체결 기준",
-                                         "asof":  "2026.12.01 16:17"
+                                         "asof":  "2026.12.02 12:36"
                                      },
                                      {
                                          "name":  "국고채 5년",
                                          "code":  "KTB5Y",
-                                         "value":  "3.739",
+                                         "value":  "3.805",
                                          "unit":  "%",
-                                         "change":  "0.009",
+                                         "change":  "0.066",
                                          "change_unit":  "%p",
                                          "ratio":  null,
                                          "dir":  "up",
                                          "note":  "체결 기준",
-                                         "asof":  "2026.12.01 15:48"
+                                         "asof":  "2026.12.02 12:36"
                                      },
                                      {
                                          "name":  "국고채 10년",
                                          "code":  "KTB10Y",
-                                         "value":  "3.850",
+                                         "value":  "3.927",
                                          "unit":  "%",
-                                         "change":  "0.010",
+                                         "change":  "0.077",
                                          "change_unit":  "%p",
                                          "ratio":  null,
                                          "dir":  "up",
                                          "note":  "체결 기준",
-                                         "asof":  "2026.12.01 16:17"
+                                         "asof":  "2026.12.02 12:38"
                                      },
                                      {
                                          "name":  "회사채 AA- (3년)",
@@ -298,62 +298,62 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "미국 국채 2년",
                                          "code":  "UST2Y",
-                                         "value":  "4.849",
-                                         "unit":  "%",
-                                         "change":  "0.016",
-                                         "change_unit":  "%p",
-                                         "ratio":  null,
-                                         "dir":  "up",
-                                         "note":  "체결 기준 · 미국 동부시간",
-                                         "asof":  "2026.12.01 18:57"
-                                     },
-                                     {
-                                         "name":  "미국 국채 10년",
-                                         "code":  "UST10Y",
-                                         "value":  "5.068",
+                                         "value":  "4.847",
                                          "unit":  "%",
                                          "change":  "0.014",
                                          "change_unit":  "%p",
                                          "ratio":  null,
                                          "dir":  "up",
                                          "note":  "체결 기준 · 미국 동부시간",
-                                         "asof":  "2026.12.01 18:59"
+                                         "asof":  "2026.12.01 22:27"
                                      },
                                      {
-                                         "name":  "미국 국채 30년",
-                                         "code":  "UST30Y",
-                                         "value":  "5.419",
+                                         "name":  "미국 국채 10년",
+                                         "code":  "UST10Y",
+                                         "value":  "5.070",
                                          "unit":  "%",
-                                         "change":  "0.005",
+                                         "change":  "0.016",
                                          "change_unit":  "%p",
                                          "ratio":  null,
                                          "dir":  "up",
                                          "note":  "체결 기준 · 미국 동부시간",
-                                         "asof":  "2026.12.01 18:59"
+                                         "asof":  "2026.12.01 22:28"
+                                     },
+                                     {
+                                         "name":  "미국 국채 30년",
+                                         "code":  "UST30Y",
+                                         "value":  "5.425",
+                                         "unit":  "%",
+                                         "change":  "0.011",
+                                         "change_unit":  "%p",
+                                         "ratio":  null,
+                                         "dir":  "up",
+                                         "note":  "체결 기준 · 미국 동부시간",
+                                         "asof":  "2026.12.01 22:27"
                                      },
                                      {
                                          "name":  "미국 장단기 금리차",
                                          "code":  "UST10Y2Y",
-                                         "value":  "0.219",
+                                         "value":  "0.223",
                                          "unit":  "%p",
                                          "change":  "0.002",
                                          "change_unit":  "%p",
                                          "ratio":  null,
-                                         "dir":  "down",
+                                         "dir":  "up",
                                          "note":  "국채 10년 − 2년 · 음수면 역전",
-                                         "asof":  "2026.12.01 18:59"
+                                         "asof":  "2026.12.01 22:28"
                                      },
                                      {
                                          "name":  "한미 10년 금리차",
                                          "code":  "KRUS10Y",
-                                         "value":  "-1.218",
+                                         "value":  "-1.143",
                                          "unit":  "%p",
-                                         "change":  "0.004",
+                                         "change":  "0.061",
                                          "change_unit":  "%p",
                                          "ratio":  null,
-                                         "dir":  "down",
+                                         "dir":  "up",
                                          "note":  "국고채 10년 − 미국 국채 10년",
-                                         "asof":  "2026.12.01 16:17"
+                                         "asof":  "2026.12.02 12:38"
                                      },
                                      {
                                          "name":  "독일 국채 10년",
@@ -377,26 +377,26 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "WTI",
                                          "code":  "WTI",
-                                         "value":  "86.18",
+                                         "value":  "86.59",
                                          "unit":  "달러",
-                                         "change":  "0.23",
+                                         "change":  "0.18",
                                          "change_unit":  "",
-                                         "ratio":  -0.27,
-                                         "dir":  "down",
+                                         "ratio":  0.21,
+                                         "dir":  "up",
                                          "note":  "NYMEX 최근월물 · 배럴당",
-                                         "asof":  "2026.12.01 17:54"
+                                         "asof":  "2026.12.01 21:27"
                                      },
                                      {
                                          "name":  "휘발유",
                                          "code":  "GASOLINE_KR",
-                                         "value":  "1,853.39",
+                                         "value":  "1,853.35",
                                          "unit":  "원",
-                                         "change":  "0.08",
+                                         "change":  "0.12",
                                          "change_unit":  "",
-                                         "ratio":  0,
+                                         "ratio":  -0.01,
                                          "dir":  "down",
                                          "note":  "한국석유공사 Opinet 기준 · 리터당",
-                                         "asof":  "2026.12.02 03:05"
+                                         "asof":  "2026.12.02 10:05"
                                      },
                                      {
                                          "name":  "국제 금",
@@ -408,19 +408,19 @@ window.DASHBOARD_DATA = {
                                          "ratio":  0,
                                          "dir":  "flat",
                                          "note":  "COMEX 최근월물 · 트로이온스당",
-                                         "asof":  "2026.12.01 17:54"
+                                         "asof":  "2026.12.01 21:28"
                                      },
                                      {
                                          "name":  "국내 금",
                                          "code":  "GOLD_KR",
-                                         "value":  "154,050",
+                                         "value":  "153,130",
                                          "unit":  "원",
-                                         "change":  "1,010",
+                                         "change":  "1,930",
                                          "change_unit":  "",
-                                         "ratio":  -0.65,
+                                         "ratio":  -1.24,
                                          "dir":  "down",
                                          "note":  "KRX 금시장 기준 · g당",
-                                         "asof":  "2026.12.02 09:03"
+                                         "asof":  "2026.12.02 12:37"
                                      }
                                  ]
                    },
@@ -432,14 +432,14 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "달러/일본 엔",
                                          "code":  "USDJPY",
-                                         "value":  "160.78",
+                                         "value":  "160.67",
                                          "unit":  "엔",
-                                         "change":  "1.17",
+                                         "change":  "1.06",
                                          "change_unit":  "",
-                                         "ratio":  0.73,
+                                         "ratio":  0.66,
                                          "dir":  "up",
                                          "note":  "야후 파이낸스 기준",
-                                         "asof":  "2026.12.02 09:05"
+                                         "asof":  "2026.12.02 12:38"
                                      },
                                      {
                                          "name":  "유로/달러",
@@ -468,14 +468,14 @@ window.DASHBOARD_DATA = {
                                      {
                                          "name":  "달러인덱스",
                                          "code":  "DXY",
-                                         "value":  "104.72",
+                                         "value":  "104.77",
                                          "unit":  "",
-                                         "change":  "0.00",
+                                         "change":  "0.05",
                                          "change_unit":  "",
-                                         "ratio":  0,
-                                         "dir":  "flat",
+                                         "ratio":  0.05,
+                                         "dir":  "up",
                                          "note":  "미국 ICE선물거래소 기준",
-                                         "asof":  "2026.12.01 18:54"
+                                         "asof":  "2026.12.01 22:27"
                                      }
                                  ]
                    }
@@ -570,18 +570,18 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
-                                       "title":  "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
-                                       "url":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZdHQxd1VZeEZKNzhfWmhiNGpUVWhPOEtKRGJOUXd1aEtqTGtENlZkQkdWaHpjdENiSGtwQlJ6eUE4TWNDdUw0Q0VKemYxem5faTRxMkpvQl9iLVHSAWBBVV95cUxQNWpWakx5eDhOemV0R1k2R1J2RHYzaGIyUVVsWktKYTlqQllCQW1fVE5yZzhZUmQtS1BCTXlwWVRiYzM2OHVudDJnZktCRGNmekNIN2tzU2RsRjh3eW9XeWw?oc=5",
-                                       "source":  "연합뉴스",
-                                       "published":  "2026-12-01T07:49:01Z"
+                                       "title":  "DSG 주주들, 상장폐지 인수 승인",
+                                       "title_en":  "DSG Shareholders Approve Take-Private Deal",
+                                       "url":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UTFFCNzctcXJXa0VoQm5tbGdUVDUwb2t4NVFEQ010MkZyY1R2MWxRck5JVmhvTEwwX1pCbTJEbmNsT0tXSG1CQTBISG5ZaWwxOFJpaERhOVVLcGhuby1mSU5VWHpXMTRaV3JnMm1mM1pJUTVCWkl4YnZ4WlE?oc=5",
+                                       "source":  "National Association of Wholesaler-Distributors",
+                                       "published":  "2026-11-30T20:52:03Z",
+                                       "intl":  true
                                    },
                                    {
-                                       "title":  "Paul, Weiss는 뉴욕에서 성공적인 사모펀드 M\u0026A 파트너를 환영합니다",
-                                       "title_en":  "Paul, Weiss Welcomes Accomplished Private Equity M\u0026A Partner in New York",
-                                       "url":  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE1MTDlKUGEwX0tlWlptamFKZldGZ0VkWUVDaGNQNG5CdFJxcjBJVVNJcnUxNUVVbDIyWUNIOUNET2dJVVlhUVpNQW5WY1dkTTVQbmxlcDBYVTlrZC1ldmJ2SDU2anFnMFNNckUxcTBvMkkwcXllVXF3ZWtnRjlQUU5SVkFqZ1NsZzJyN0dtX0NJOTlNdTg1NlhwWHA3OF9wV3dLVE5Fdm5pVWxvVjh6OEZqSFRQZw?oc=5",
-                                       "source":  "Paul, Weiss",
-                                       "published":  "2026-11-30T17:01:04Z",
-                                       "intl":  true
+                                       "title":  "탈레스, 佛 레이저 기업 루미버드 경영권 인수 추진∙∙∙주당 제안가 38%는 특별배당",
+                                       "url":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zSURjdmtsUV9RR04wZ1Jya0hmRmNKOXFvaU5TS2hyeVdnVDJabDdhaV9OTDZ3Zm9mbS11RG04S21pMllWOUEtSG50dmNHTHBfdEs2LUtaaU5VcE90NG5YOW8td2xwWFAwUXc?oc=5",
+                                       "source":  "한국M\u0026A경제신문",
+                                       "published":  "2026-11-30T02:54:00Z"
                                    },
                                    {
                                        "title":  "기업 지배엔 예외, 실물 투자엔 규제…공정위의 뒤틀린 PEF 잣대",
@@ -594,12 +594,6 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91d01jNFN3Mk5kY21EaEl5RnBrYkFrNnFKbXQzX3VSSjFDOWw3MUg0clpXZmdsa1RNcnBFVFFFOWxfeUZMcFpKcHBGLVcyVWE0SGVMRHFRd0VlQQ?oc=5",
                                        "source":  "한국경제",
                                        "published":  "2026-11-27T07:38:33Z"
-                                   },
-                                   {
-                                       "title":  "IMM PE, 코오롱인더 소재 사업 2500억원에 품는다… 내달 초 SPA 체결",
-                                       "url":  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3Uya3FMX1JJNXBrQUE0OGhidEZFeUZYRTBUclJERFg5Um44U0tJUDRRbnBrelk5aTRuV1JWTHlJaXV5dlJ5akxrVjh2NW5UMFpaNTFnZWdZZkRlRDU1bU1zZkg1ZS1IQUhYamI3SHdfTURJYnVnd0VQblFIc3R2QXBCTFhRQzjSAZsBQVVfeXFMT2dtLXBDMS0zMnAwNmIwSlBSR0ZxSDdfV3IzWVZhNUU3VUM5ZUhBOUFsUjFwSERHekFwWHEwWjRTR21LOEF2NTdfVFAyUUM2Mjl0azM2a2NsVk9GcGVsVDJTUHpmQXBNeDd3OWFDUndRZVNreFlOc1RKc1lfcmJicG1zbjRES2gwU0RxQ0ZOOVc2S00tZDJLbDNiRGc?oc=5",
-                                       "source":  "Chosunbiz",
-                                       "published":  "2026-11-26T23:56:00Z"
                                    },
                                    {
                                        "title":  "이찬진의 PEF 현미경 점검 마무리…대형20 중소10",
@@ -622,24 +616,22 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-22T08:00:00Z"
                                    },
                                    {
+                                       "title":  "MBK파트너스, 日 와콤 1조원대 인수 추진",
+                                       "url":  "https://news.google.com/rss/articles/CBMingFBVV95cUxObjIxQVlEY3FEUzFpcUF6cExGUE5XN0dfZS1fVnV5clVhVlh2aGUtenZMVDhsU1k0NVFWVmhHcEVhelFQbFJoRUFtQ2JrUVlnVkdhb3pTVXlNX1RSREh4b19xVWYxZ1NFZTRJbTJQdjhlOUFQMlpiR0hPUW5RZk5qdDg0VzMyRXdvc0JhV3NaWWRqU0FHWXVjTERKMXg4Z9IBsgFBVV95cUxPcjN4R0NwRjZzcjJTaXRja3RfSlNoZlRqaXA0VlJWTXhpVGhJekdOc0tqV2xLdWdTRlVIcENOLUZRX3FJbXZOUTBWUE56TkZCZm15TE9yVElXMERCZzZzdkxUUkVoUmxBaFVOa190NGdtRnVic3RMUTBnUUtHSXhDX0RoVmo3SzZmWElKbVl2X2hzbnpNQTRmUlpWODRxeDdrNmpMNVgwaHczSVFhNWt0ejd3?oc=5",
+                                       "source":  "Chosunbiz",
+                                       "published":  "2026-11-21T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "[분석] 사모펀드의 한국기업 사냥 ··· 무엇을 노리나?",
+                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOUF9QWFNLbloyS2lpbzNxRnFUeGZXOWpQb3JJTDNCb3hrRG9QNDJ6TXRxUmtSbkNDc0tvVnBPTFV3N1lHbklCeFJNUldCZG9LMmh1Yzd0ZXlhNE5PaU1pUi1tQ1B4T2tGRUc4ZNIBcEFVX3lxTFBQUzd6MVQwUS0tWXQ3WVB1X1hSZ3VuRlItM1BOOHBaU29oUjJuOWppU3hnUTBUV3hDSEI1b09rSU9xTGtFaFlZQWhLbGJMNFpYREFJSVlfUXJ5bVpWM3NWLWdjbkl0U3l2QkxGN1loQkY?oc=5",
+                                       "source":  "데이터솜",
+                                       "published":  "2026-11-20T08:00:00Z"
+                                   },
+                                   {
                                        "title":  "MBK파트너스 \"고려아연 원아시아 출자, 정상적 투자 0건\" 주장",
                                        "url":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZUF1WUJMSmJjZ2plS0ZYSndBaG10Q0RxT0ZXcC0xVmxXMVN5MFhNOWJjVU9pR3VvZTdIOHhrdnBhcm1QTTgyOE8tTGMzVmRDQXJjcVpPSXJQVnZldUlDNXpKc0kwcVFr0gFuQVVfeXFMUC1JWEUtTFpzUDJ2QlpXcFVqZHNvZFJ2OEg4YnZmeVZyUENuN3ZVX2J1QzZtV2pjMi1SXzVLZlFCb2tiZjN4TXctZUVZXzBvYll2WmJKcVIxQVRMVFZ1dm5HME9EcjE3NGVfakxBcHc?oc=5",
                                        "source":  "머니투데이",
                                        "published":  "2026-11-20T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "中국부펀드, 美사모펀드에 다시 돈 푼다…미중 긴장 완화",
-                                       "url":  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FX09ObC1HNGhxaTM0MlNBbjNtUWxfMGo0ZHFuTTFURjY1ZkdVSi16Vk1vMWRtSGtneThUTmhVT3hLUmNqcUVRaDQyN2hGYW4wbEdDOTJkdmVmNXF0Y3Z4MGMtSkQwaTJNNTZIUHR1V0tsU0U?oc=5",
-                                       "source":  "마켓인",
-                                       "published":  "2026-11-20T06:41:15Z"
-                                   },
-                                   {
-                                       "title":  "TPG는 며칠 내에 BILL 보유에 대한 상장폐지 인수를 진행합니다.",
-                                       "title_en":  "TPG Eyes Take-Private Deal for BILL Holdings Within Days",
-                                       "url":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWEtKUlpvd2I1bmdGZE1CdnNyUUU2aDVuaWJXSWY1UXJ0cTZNY1hfVk5IWDNPNzA4UVdkTzR4RXJsc2JsZmRzNFlTQzByaTZObFNWWFlLSjVpWHNsRktIUF9mOFB6ZUw2RDlvc0lPbzAxMmFRQ2NXQ0wzc2RRcnE1eHJoZVZHZTZ0Vnd2ZExXUXdhTEFKZXVhYXJ5ajM?oc=5",
-                                       "source":  "PYMNTS.com",
-                                       "published":  "2026-11-17T08:00:00Z",
-                                       "intl":  true
                                    },
                                    {
                                        "title":  "MBK파트너스, 2026 연차총회 개최…내년 해외투자 적극 확대",
@@ -654,24 +646,24 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-17T08:00:00Z"
                                    },
                                    {
-                                       "title":  "\"사모펀드 적대적 M\u0026A, 경영권 인수보다 장기 기업가치 창출 능력·책임 검증해야\"",
+                                       "title":  "\"사모펀드 적대적 M\u0026A, 경영권 인수보다 장기 기업가치 창출 능력·책임 검증해야\" - 머니투데이",
                                        "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EYS1lbEFGbEkySGJQSFFCcjBSWW1mdzQyTXNrOEZlRWhKVUV2enJTM08yeXhnY0k0dzhOUWhiM2JDc2RXQ1kyYi1qNnpqZWVTRUdLYUxBZDlDeXp1bDFxTWctQWw0MFBVekdwTtIBckFVX3lxTE0wSGV4OFRfN0N0YU5QYkZyV0pKeEtJc3JWOEdYcXlXWU9SQmNCZkxjR3dUanA1dU5HYVlsNmdzUzBSdERPOXpRLXV1UWxhQjZ1NWk4RXBQeUtDakRtbFJhaWFvSmUwQ1dmZnlFNndqQlZmdw?oc=5",
                                        "source":  "머니투데이",
                                        "published":  "2026-11-13T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "삼성화재, 英 캐노피우스 경영권 인수…지분 80.6% 확보",
-                                       "url":  "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXR4WDJnQjFxbm1lQms5Wm50aVdubkZyUWEtZzlieW4wOWdfRGg0SUJZMHdxZjZwWnQ0UzBobTM3REhvOFJtYTJlTmtoUUdvTGxCMFhma0l3RmpzajRIREFleUhSenRMUEJSdTZaVWpwdzFSby1kaGQzQVRaQU9xNnM0TQ?oc=5",
-                                       "source":  "인베스트조선",
-                                       "published":  "2026-11-10T08:00:00Z"
                                    },
                                    {
                                        "title":  "급여 감소로 인해 Blackstone의 Marquee 부동산 팀이 유명인사로부터 퇴출당함",
                                        "title_en":  "Dwindling Pay Fuels High-Profile Exits From Blackstone’s Marquee Real Estate Team",
                                        "url":  "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUs2SndVLXBMWXF2QWRhV3RiTUJvQ1ZucTI3OGxNY1JGWGdoRWtIV3RHZllwbUlJd0RuRHRjN0JVdHpBTE9nYmc2SWRtaHJ6bmxPNGN3ckFQcFRlMzBnMnlRb2VIcFdPSzhfbmE1MlEzblhvRWYyU0Exd2VPOFhiMEFpODJqdzhKcVJZbHpOM29mS2F2dVgtQUUtcGJEbktMbTRUZndqc2NWRWphcXRPT2JXcjNpWl9Xc082dUctaEFYanNFc0xORHljUUU?oc=5",
                                        "source":  "WSJ",
-                                       "published":  "2026-11-08T08:00:00Z",
+                                       "published":  "2026-11-10T08:00:00Z",
                                        "intl":  true
+                                   },
+                                   {
+                                       "title":  "삼성화재, 英 캐노피우스 경영권 인수…지분 80.6% 확보",
+                                       "url":  "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXR4WDJnQjFxbm1lQms5Wm50aVdubkZyUWEtZzlieW4wOWdfRGg0SUJZMHdxZjZwWnQ0UzBobTM3REhvOFJtYTJlTmtoUUdvTGxCMFhma0l3RmpzajRIREFleUhSenRMUEJSdTZaVWpwdzFSby1kaGQzQVRaQU9xNnM0TQ?oc=5",
+                                       "source":  "인베스트조선",
+                                       "published":  "2026-11-10T08:00:00Z"
                                    },
                                    {
                                        "title":  "Penske Automotive Group, 상장폐지 인수를 앞두고 3분기 보고",
@@ -682,10 +674,18 @@ window.DASHBOARD_DATA = {
                                        "intl":  true
                                    },
                                    {
-                                       "title":  "사모펀드 인수 후 호스피스 이용, 메디케어 지출 및 환자 결과의 변화",
-                                       "title_en":  "Changes In Hospice Use, Medicare Spending, And Patient Outcomes After Private Equity Acquisition",
-                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZTEI3ci1QelhBS1MxWmdXRDIwV2NuQkxwNDdWcWRyTWhKLW9KbDBxZ1R6MDdScmFvSGp3N2xELXYwRWtyRnhuMUdXWXlIVjliY1dGMHM0YkdkblhKWXBMb2lUUGhHdnRjMnczMQ?oc=5",
-                                       "source":  "Health Affairs",
+                                       "title":  "사모펀드는 요리되었는가?",
+                                       "title_en":  "Is Private Equity Cooked?",
+                                       "url":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZWkRab0VKbGF2cWRreVpMMkQ5QldTcHp2STZBX3lUamJtQjdxN0ZZTUdTbGVPdXVWc0NHV3FqLWRqb2JWVE14b041VWNZLS1oQjV4QQ?oc=5",
+                                       "source":  "Andreessen Horowitz",
+                                       "published":  "2026-11-04T08:00:00Z",
+                                       "intl":  true
+                                   },
+                                   {
+                                       "title":  "사모펀드가 호스피스를 구매한 후 메디케어 지출이 증가합니다.",
+                                       "title_en":  "Medicare Spending Rises After Private Equity Buys Hospices",
+                                       "url":  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVFuMC1mRkZNLXRUQk9tdG9XeS1URThDaTdlMXU1c0pMelB2cDZ2aXdQNlNOcGtELUk5RnlPT2dzQTNtNkN1TWZISHlrMGdZdGw0ZVgwUXJ6WHM1enZoVkJUSUZLdWZRSXJ3ODU4T0lTN1lPd29Gc3RmbUV3WS1CcWVWOFJzZXZzS1ZGZEpXRDA?oc=5",
+                                       "source":  "Harvard Medical School",
                                        "published":  "2026-11-02T08:00:00Z",
                                        "intl":  true
                                    }
@@ -699,25 +699,17 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
-                                       "title":  "차용자와 투자자에게 있어 사모대출은 그 어느 때보다 중요합니다.",
-                                       "title_en":  "For Borrowers and Investors, Private Credit Matters More than Ever",
-                                       "url":  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS2x3MVRCdG40enJvTk5WN09qT3hrZENaUkhUMWFOaDIwUDJsVmlXNXVseDh0LTd3QXZkdXZuM3RUVFQ1WDRWM3BkeUl6YU8yZzZhTjFseU5aTS1YSHFtb2k0UElMVUxtYTlCZ3hBTTZqQjlESVk3VW10QlByTjR4YnNxNXNCY2gyanB4WFdfdXlIckh5RDYwMFF6NENienoyMnUxZ21QQ085OEFZTncxazl0X0t5N1YtZ1JzaE5BcWtCQ25Mb0RFa3I0U3gyemxFTlU2WU9IbC12cERKLUZsNUZqU2VYcVFyUV9n?oc=5",
-                                       "source":  "AllianceBernstein",
-                                       "published":  "2026-12-01T19:26:08Z",
-                                       "intl":  true
-                                   },
-                                   {
                                        "title":  "한화증권·KB증권, 토큰증권 제도화 앞두고 사모사채·사모 MMF 함께 준비 |",
                                        "url":  "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zSTJlOTBxanl3VGdsYVhfcTZUeUlzTU9rVGVJWVdXbTByaW1tLUpkS3pKeEZ0bWxjcUtXOXJPaUJ3QlhnTTJodzZiZlY5djJYU01VZGwyZUhTeUExSzJGUUN1a3V0QWY3SHEzMWhUa3FleURv?oc=5",
                                        "source":  "연합인포맥스",
                                        "published":  "2026-12-01T01:58:21Z"
                                    },
                                    {
-                                       "title":  "특정 기준을 충족하는 개발자에게 우선권을 부여하는 BDC",
-                                       "title_en":  "BDC to give preference to developers who meet certain criteria",
-                                       "url":  "https://news.google.com/rss/articles/CBMijAJBVV95cUxPd0c2V1o0eUFpb3pKUGh1OUZzNTlpSXAtb3dGUi1KcnN3bXFQT0J5bWNoVkZETTVQVzNraUNuUkZISk03c0d0Uy04d19NTXBjME94Y3lNNlF3Z05OYlVfMm9BZDN3ODB5T2dTQVM0RGYwWExISnZXTHVxcDRndDBxNlFDRkNkNUxUWmRFQ3FuYUZRYXo4RVQ0ZHRPbGhPT1NhUVo1eENKQjVsNEFHRDl6NlUxU2MxTFNlMDYxX0ZpN0NiTnFsdmt3bFl5eGlvQUx1T241YUdRUVZLYlZFYlBUbFZ6akY0SkF5azBiNnlCcGdfYzZhbVdHR1NBWG44UWxadVJhXzVSQ0Mwd2VD?oc=5",
-                                       "source":  "Baltimore Fishbowl",
-                                       "published":  "2026-11-30T21:49:33Z",
+                                       "title":  "BDC 주간 검토: JPMorgan은 채무 불이행에 대해 걱정하고 있습니다.",
+                                       "title_en":  "BDC Weekly Review: JPMorgan Is Worried About Defaults",
+                                       "url":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjg2eWNvWG5OWlFsZ184TkNVOXkzWFlUSUJnQ04wSFIxN2YyMmlhalBLeWhLYlNleW00cHl3RzlvYzVOdlUtMFJDZWptVWlvOHB0bmctbDVhalJNTFp6MnRqdmJvMWFYMHhyUWxvSUg2U1VfUkhKUmd1T2JXQWZlOU9xaGhORUY3UFJrajJBZHY1NUpS?oc=5",
+                                       "source":  "Seeking Alpha",
+                                       "published":  "2026-11-28T13:26:20Z",
                                        "intl":  true
                                    },
                                    {
@@ -725,6 +717,14 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YM3V1M2FtMm1FRmk1WFEyd3BuUFRURzZHSUhVUVZKdjhKRThrM2pJRlpLeGVFLW5kVUszZE41LU5fbGE4dmJCejlxd3lQOVlCOU9tLVJBNEYyRDZvcUcxSXUzSERYNGxfTXlUaHBkck8?oc=5",
                                        "source":  "연합인포맥스",
                                        "published":  "2026-11-26T04:38:22Z"
+                                   },
+                                   {
+                                       "title":  "BlueMountain, 신용 기금을 위해 7억 3600만 달러 조달 - 업데이트됨",
+                                       "title_en":  "BlueMountain Raises $736M For Credit Fund - Updated",
+                                       "url":  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0UtS2tnam5RdG1ndDJ2dzBHaVFDYXFueDhyOHpaUTVlVzNSYl9JZUd3dUhGNkRPLVE3d3lsSmFwUWNSMFVEb0VaRVlfTlVkR3NFOWRjampoenBUSUZkcldnSV84eWZSWGFDNFB3X2x5WXJSVTE5U1p1VzFDUzB2SGlPSGxYN0Z1SDRLTV84TFZzWmRYc0tn?oc=5",
+                                       "source":  "PEI Private Equity",
+                                       "published":  "2026-11-25T10:45:42Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "MBK, 와콤 인수금융 7000억…日 미즈호·MUFG 확약",
@@ -736,7 +736,7 @@ window.DASHBOARD_DATA = {
                                        "title":  "Deutsche AM, 20억 유로 규모의 직접대출 펀드 첫 마감 임박",
                                        "title_en":  "Deutsche AM Nears First Close for €2 Billion Direct Lending Fund",
                                        "url":  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSElFUGRGUGxzRW1pSmotSlAyU3FHOGl5MWVUUWxoajF1MTZWLUd0bXdCVzZfNVZjcDVrOHBpSThjcDhPRGVrZFpCakFONEpPS2hPWE10czZocWJETUdFMGNEMlNKQlEwNkhTWS1CdTNZcnJFcFVnbWtwZko5YzVFd2RIN2o4czJsckFSbkNwSURQbndJanViX3hMVnNYdEp2YUI3REVYZVRGYzY2anBEYnAwVHo?oc=5",
-                                       "source":  "Bloomberg",
+                                       "source":  "Bloomberg.com",
                                        "published":  "2026-11-24T13:42:33Z",
                                        "intl":  true
                                    },
@@ -747,18 +747,18 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-20T08:00:00Z"
                                    },
                                    {
-                                       "title":  "IFC, AfricInvest가 지원하는 사모대출 펀드에 대한 투자 제안 공개",
-                                       "title_en":  "IFC discloses proposed investment in AfricInvest-backed private credit fund",
-                                       "url":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMk8wZWUzZGpxa1ZwYjBJMDdvWjREMTNQek5aMXNzM1FQSlh2SWd2emtmQ01DVUNaZERRSVRKRkxPMFpLbUszeDUwMXItRlBwZXhVVVdPT2RndDJwaEFuVVdqTWtJV1dMaFUybWhFM0Z1VEhvTmowQUhKRUJBdDBGOW5ranRQQQ?oc=5",
-                                       "source":  "Africa Private Equity News",
-                                       "published":  "2026-11-20T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
                                        "title":  "미국 사모대출에 쌓인 3조원…증권사 부실 전이 우려 By EBN",
                                        "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Hb196WDFtazlQLWZKLWJRNDdSamxqOXZja0MzOWJGTERCSTlHOVhyeVJ2LVVvMzlHeXFUaWR4RTJzdTZ3TFdxczlQQS13MjlIc21LZ0QyTG14UUxicFA2WFJUWHR4enp0ODhfY3MwSXE?oc=5",
                                        "source":  "Investing.com 한국어",
                                        "published":  "2026-11-19T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "UBE Capital, 2억 5천만 달러 규모의 업스트림 에너지 크레딧 펀드 출시",
+                                       "title_en":  "UBE Capital launches debut $250M upstream energy credit fund",
+                                       "url":  "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMEhpNkpUeDlLVGRybmpVSE1YWGdZWVNEVXQ0RUc5UnpYaEhYRGZadktyOWR5YXkyTXpHQjFtY0xtcG9wbXhMUC1BYWgwNEVPOUlaOHdGVDdNQUFtNWE5TXNqM0RzQU44REMwQ1BNQ29lOEZnWlZYT3ZTRDhGTGRMWUNMWnk1dUJQT0Y3b3pKOG1vZW1QTUFiZHhDXzBndGRCV0s2NlpYbHFhNnU4YkpIYVd5OFNUaGdlaGo1YUgxcjhKXzlsVTZaanFBZkFISTBNZ09RZndJY3prVVZlRkVLNnB6ZnhpZUg0Q1FxSGV2eUtWdzljYUR3MFkxekJIck9HNDZoVUdFcUlfcWVDSnFUUFpVa1VzcFkzM0VYMGU1ZXZRdmZxcVhxUHpNMWtEUld4Sjlka2M5dzBDMnlHSEpzaE9zb2NVQQ?oc=5",
+                                       "source":  "Dealroom",
+                                       "published":  "2026-11-18T18:44:01Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "앵커PE, 카카오엔터 인수금융 6개월 추가 연장",
@@ -767,11 +767,11 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-17T08:00:00Z"
                                    },
                                    {
-                                       "title":  "위기를 촉발하기 전에 사모대출 위험을 줄이세요",
-                                       "title_en":  "Reducing Private Credit Risks Before They Trigger a Crisis",
-                                       "url":  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPamlEQ3h5UXBSMDZ1Y2pJcnU1aF9jUmJZVXlwdTNVWUZCOC1DRF9UdU45RFpvRUVMUUF5VFYzLXFQbG5zcGx3ZzhKQWttczFZeXpJQTA1SmVtVjZhNm96WklaVEZsTFJNdjFsdHdhbEhHSmZkR1czR0Rld01HQ2c5ODg1cWRlUS1KeENLRUZ2TVJZSlhsQTNCdWNLNi1WLWk2eUE?oc=5",
-                                       "source":  "Center for American Progress",
-                                       "published":  "2026-11-13T08:00:00Z",
+                                       "title":  "2026년 민간신용 조사: LP 및 GP 조회수",
+                                       "title_en":  "2026 Private Credit Survey: LP \u0026 GP Views",
+                                       "url":  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNek1VMGQyTEJjSC1pcXowTW9sZ0xoQjBUNFBaTTVKT2tTamx0Wm1jMHA3MVBXWllGTzFEOEozMGxQN01jMVhvQ25GbkV2MDVLUVJlczVab0ppdXVLbGtYYU5LWF9MTVNGY0lxcVVzTXZLd3Roc096NU5DV0Y3bjBNVlJwbw?oc=5",
+                                       "source":  "Goldman Sachs Asset Management",
+                                       "published":  "2026-11-10T23:34:19Z",
                                        "intl":  true
                                    },
                                    {
@@ -779,6 +779,14 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGUDd2ZXRRVmlOSkVXcnI2N3BVN3pFMWlkOUhSNHYxU2pCRkZMeUw5ZTlwQWdJeXhndkZ2T29Gb253U3lUMTlHYTNVdUJFY0ZtN3l3YzF0Rk8xSGI4TnVLWV9TajVtdncyUXZKUnFB0gFyQVVfeXFMT3NMTDhzMmgyU3B2OTl1eExNM09ZYmxnOFpIdE80MTJtZkxPV3RYZER4ME54ajl5NU94dThjZ1NRa1p1UFRMaGcyVmVfcVlEZ21UeTh3WWF5MkdDeFIxSE5kel9XWTdlZjFYWlJVeTRzM0hR?oc=5",
                                        "source":  "법률신문",
                                        "published":  "2026-11-10T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "사모대출은 미국인의 저축과 금융 시스템에 위험을 초래합니다",
+                                       "title_en":  "Private Credit Poses Risks to Americans’ Savings and the Financial System",
+                                       "url":  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVRrOUlxNFliU1pieHZrUzk0bjJlZXlfREVxWjczRC14Tk5zTG02Si1MMWg5a3FoSkU4RlJ5emV0TFJTZENsMDJyaHFqd0NzaXlTYzhDMFJmaVlqdy16QmpVS3VqMEtNVE94UFgyaEZPWkp2SFRPVW1rX0laYXZyYVl1T0Y0WEgwODdDUTZjUWtPcE93azJ3QUF4NTd6RXFPbEM1dTlGZWtFMEFxU3UxQmY4RFE?oc=5",
+                                       "source":  "Center for American Progress",
+                                       "published":  "2026-11-05T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "사모대출 운용사 아폴로, AI칩 담보대출 \u0027전주\u0027로 부상",
@@ -797,14 +805,6 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHN0RtaXo2U1ZjRG1YOERrQW90QWRzODRBSFM1X01Ed3h5eGVVVkhGRWZua0pBSmF5d0RpMDJkUUVyaGN6UmpRU2Q5ZGxKWVV0bHlqbFgyS0JsQQ?oc=5",
                                        "source":  "브릿지경제",
                                        "published":  "2026-11-03T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "DoubleLine 기회주의 신용 기금, 2026년 11월 배포 선언",
-                                       "title_en":  "DoubleLine Opportunistic Credit Fund Declares November 2026 Distribution",
-                                       "url":  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMG5CTWpqQ2FrY2w3Y0hhQmg3WTR4Rk1SRktKMXp6aVo4SGI0QkMyd3hqMDl2YndGZDVMY1JiMTZ2eXl2UUwwZ0hqMzdyTVA2QzVBZ21QUlZ2QUlCOXVvODJ6RjVpRUY1N1EycGFmVTlDUUVvMnA5YnhGMXlydVJ1UUxNREFqZmpDU2tDRHVhb0VmVkNSTWNvY0dmRkFwRjI4Tlc3dmZWcVBSbDlzYjlN?oc=5",
-                                       "source":  "Yahoo Finance",
-                                       "published":  "2026-11-02T08:00:00Z",
-                                       "intl":  true
                                    },
                                    {
                                        "title":  "\"삼전닉스 쏠림 심한 한국 증시…사모대출이 위험분산 역할\"",
@@ -828,11 +828,17 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
-                                       "title":  "포르쉐 벤처스(Porsche Ventures), 1억 5천만 유로 규모의 딥테크 벤처캐피탈 펀드 출시",
-                                       "title_en":  "Porsche Ventures launches €150 million deep tech venture capital fund",
-                                       "url":  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVmd6RGxQdVo3Y0lkUzd4elR1MF90RGJSOXVrMWpqOXpDaG0zaWpGa2F1QTVEaWhSTnJBZE5BSmlUcEZvaTdqellWYzBURHFXMVV6YlVzQjNsMXMzOHRuV3c5ck1kNGs2X0N0UnI2aGd0TDF5YjFoVVNfRVhrRW5qQQ?oc=5",
-                                       "source":  "Porsche Newsroom",
-                                       "published":  "2026-12-01T08:54:15Z",
+                                       "title":  "VC협회, 벤처캐피탈 자율규제 평가…11곳 우수·시그나이트 S등급",
+                                       "url":  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SbExfR1duT2swQ2tfN1h4SHZXRUJNWDA1c0ZZS2ZSYTBSS01Eb1czR2ZjSUlHZm1QZFhDRjNObWdWd0xDVWZmYjZpSmY1dw?oc=5",
+                                       "source":  "전자신문",
+                                       "published":  "2026-12-02T01:18:47Z"
+                                   },
+                                   {
+                                       "title":  "RCOAST, 수익 성장, $945K 사전 시드 라운드로 모멘텀 구축",
+                                       "title_en":  "RCOAST Builds Momentum With Revenue Growth, $945K Pre-seed Round",
+                                       "url":  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV01zbGRYSmhmZ3JSSFhKS3llMFZMbkFvaUllMmYtOGxPbWJfLVVpQ2ctMng1NHZoa3BYdEFxTnRPNTY3MnFHY0V5STMzREwtOWZvWkVIOXZMajVMSTkzRmZ1TUF5NFRvOHlDZThpcF8weGcwS3hqMWtNMmtqWGsyTlQxczYxVE1aSHpKTzlMMUN1cFZlS0xmT1g0UTh1eDRUd0ppR3NuMktwRllBV1BmOEpHNU9UZ0xLUkZaMg?oc=5",
+                                       "source":  "WilmingtonBiz",
+                                       "published":  "2026-11-24T20:25:02Z",
                                        "intl":  true
                                    },
                                    {
@@ -848,16 +854,32 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-19T08:00:00Z"
                                    },
                                    {
-                                       "title":  "올해 1~3분기 신규 벤처투자-벤처펀드 결성 \u0027역대 최대\u0027",
-                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HR1hYYkFObzFkQVNSNFlzUklKR043ZTE3bE9EX3RDV0h4NGFPNjc0NVJJaDNoV2RHUk5vWS1CUE9IN21YYUVkTHRlTy1ReHgwMnRSN1U3QklPMFlmdDNiQ29kX1o4N2kzaFFzMQ?oc=5",
-                                       "source":  "대한민국 정책브리핑",
-                                       "published":  "2026-11-17T08:00:00Z"
+                                       "title":  "벤처캐피탈에서 무기고까지: 미국의 신흥 방위 기업에 대한 국방부 지출 평가",
+                                       "title_en":  "From Venture Capital to the Arsenal: Assessing Pentagon Spending on America’s Emerging Defense Companies",
+                                       "url":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVVHeFZQblhVN2ZBQlhsOEJvRE5mOHdubm1kVUlNSWllT0J1dDhzZi1zdGpMWTRmLXZCVE91bEZPWmw2X19fVzNsTG1zVkRITGpINUZjT0JxbTRHMnF3b0hBclJld0JNSWhZOWxuUnVfeTJOcVp5ZmZoT1ZiWGZOQ1lUZTVDV2hIVXNveXdaSld0bXJ4c1RIbkpmYVBLaHZpN0FLaW1OTlNPNXFlNzRRQlg4dm5wZG9XMUdV?oc=5",
+                                       "source":  "Hoover Institution",
+                                       "published":  "2026-11-17T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "내시경에 AI 접목한 메디인테크, 338억원 시리즈C 투자 유치",
                                        "url":  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSV1FyWUVnRXVqRnViZ21mZ0lLR1JZTHZNTHpHa0c4YlJTMkZhSDhQQVhCd05XRzM4b0g1N3Z4aXdFSzhfVGoxdVpJeGx3d0E3UW1rNGJ2TjBmaGJuUWFnSmlTMUVNcTNhdFE?oc=5",
                                        "source":  "AI타임스",
                                        "published":  "2026-11-17T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "올해 1~3분기 신규 벤처투자-벤처펀드 결성 \u0027역대 최대\u0027",
+                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HR1hYYkFObzFkQVNSNFlzUklKR043ZTE3bE9EX3RDV0h4NGFPNjc0NVJJaDNoV2RHUk5vWS1CUE9IN21YYUVkTHRlTy1ReHgwMnRSN1U3QklPMFlmdDNiQ29kX1o4N2kzaFFzMQ?oc=5",
+                                       "source":  "대한민국 정책브리핑",
+                                       "published":  "2026-11-17T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "Remedy Robotics는 시리즈 B 자금 조달 라운드에서 6200만 달러를 모금했습니다.",
+                                       "title_en":  "Remedy Robotics raises $62M in Series B funding round",
+                                       "url":  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzlnSi1oZnlLbnh1bnAtS0NHQ1M0a2FCaHVaZlkxM2VhalZCN2taanlBVHJsU0tmcFdZTk11NmR5OTN2LWxSd1pFT0ZFT29qZ21tSzU2STZVWjZURFBxVFRrdzhaenhWYUswQWpJWDdzMFNEMTNTWjFZVHYwdElNMTRuaEN5UTAwWE85ZmZ2ZVdLSTRBVXpTOS01bW9CMGJsQk9rc1JKWWRWSzhQSXVLTFBvdw?oc=5",
+                                       "source":  "MassDevice",
+                                       "published":  "2026-11-16T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "심혈관 영상진단 ‘레이와트’, 130억 시리즈B 투자 유치…28년 상장 목표",
@@ -872,40 +894,10 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-15T08:00:00Z"
                                    },
                                    {
-                                       "title":  "부스의 기업가 허브는 스타트업과 베이 지역 벤처캐피탈을 연결합니다",
-                                       "title_en":  "Booth’s Entrepreneurial Hub Connects Startups with Bay Area Venture Capital",
-                                       "url":  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkxLYU80ZjVhcDhmVXJoRkZQYTNsY0hsWmJLMXFRQ0NKTEFreURhNWNnWGRRSzN3QlVibXQ2MVdzWXA1ODZaU09zZDQ5akJmc3J6R1JhSFphTDVYSGJ1a2ZGOHZWQ09pejdHSWdOT3dDWU05bGRrdmhraGhqaUtuMXRpM21LWmxlWjdfN3RNTUVqamtLcC1kQi1wLVNZNWF1aGxzMWJvSG94OThXMlNuVHdR?oc=5",
-                                       "source":  "The University of Chicago Booth School of Business",
-                                       "published":  "2026-11-13T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
-                                       "title":  "이탈리아의 Revolv Space, 시리즈 A 자금 조달 라운드 종료",
-                                       "title_en":  "Italy’s Revolv Space Closes Series A Funding Round",
-                                       "url":  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmpvMmJYYWhvbzJVRkNXSUNiWDQweDRnbUNfQ2tvQURZekJPSTJHNDQ5dF9pNzIwY3FTYlRfOU5qUDk5MWhyZE1YSlQ3dkNOeV9yYkZRaVNxc1cwaHpfRGlOQXFEQUd2THNHazBjSGw5dlNRaFdveWduT2xFLUNXTUNUQ0hzRDJzdlpvTTdHdDBYY2pLQjhLNUdPUG14ak1GcUE?oc=5",
-                                       "source":  "Via Satellite",
-                                       "published":  "2026-11-12T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
                                        "title":  "모태펀드, 중기부 역대급 예산…\u00272조 출자 시대\u0027 열까",
                                        "url":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DTERJOEhQbzAwOGtXdW1ocHdNYkpvRWsxUFE4WkRBUWY2b1F6RU44WmhSaWxJazF1UmQ4SUp3a2JfQXNsbzdmVFdHYl9UUjZU?oc=5",
                                        "source":  "톱데일리",
                                        "published":  "2026-11-11T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "시흥산업진흥원·한국벤처캐피탈협회, 스타트업 투자유치 지원 맞손",
-                                       "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTFAybjkyZjVob3pROTkzdGZuSkQxanZuYjd1dTVXcHlDTW5FY25qdTVVSDlVM1pRYU4zaWNMNFgtczNrYmNfeE8xQ3hHUFYzNTI1OW9VVy12cWcyQ0dNZG5NTkZXVWh1Ym1LUWxLQ0NaZF8?oc=5",
-                                       "source":  "신아일보",
-                                       "published":  "2026-11-10T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "SRTD는 세포 선택적 RNA 치료법을 개발하기 위해 3,150만 유로의 시드 라운드를 모금했습니다.",
-                                       "title_en":  "SRTD raises €31.5M seed round to develop cell-selective RNA therapies",
-                                       "url":  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHFCdlZSMkJBeHd2Z0VWcml6RGxpYXN6anc2ejlzeXdkZUdvS1o4VUxGa1Z3aXBXdUNieE43VEJXcnRPSjBjeXViS19KN0RVbkdjZERlT0pDbjktRkxna3VTUHJZQU5pWXlTZ2lHZzJjSk03YXFjZnFuRWxCWnFLTXNIeFlDZGZ5VkxoVkZkalByY0dTQkFZUGx1ekZQdDIxVThXbzVRVkY1bW1LaXJKX0hQMl9KUmFu?oc=5",
-                                       "source":  "European Biotechnology Magazine",
-                                       "published":  "2026-11-10T08:00:00Z",
-                                       "intl":  true
                                    },
                                    {
                                        "title":  "Sequoia Capital의 새로운 수장은 Roelof Botha 시대의 잔재를 쓸어 버립니다.",
@@ -936,6 +928,14 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-06T08:00:00Z"
                                    },
                                    {
+                                       "title":  "2026년 3분기 네브래스카 벤처캐피탈 업데이트: 후속 라운드 및 액셀러레이터 프로그램",
+                                       "title_en":  "Q3 2026 Nebraska venture capital update: Follow-up rounds and accelerator programs",
+                                       "url":  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGpDaGt1RXlzZUIxSEhuQ3NYNXpUQmVYMWNYZ25nWUsxZG1DeXpZNzRNZ2djMVJiX1RTVGt0V2pIeWcwMnVWcktTeTd6Z2FkRXpDMFpvOXA0MlJ3dFdnSWstTXdVR1psMmh0Qlp4LTlqUVZJLXlFd1NNSFZUS0xManhIa1NGRjlUV2hFMmVIWlRrc3FORnYzQXo0bzhJcXpHZUFNSW1ZU0M0RDM1anF3OXdhd1BjRVNzUWItS25B?oc=5",
+                                       "source":  "Silicon Prairie News",
+                                       "published":  "2026-11-04T08:00:00Z",
+                                       "intl":  true
+                                   },
+                                   {
                                        "title":  "투자에서 기업 연결까지…바이오벤처 성장 돕는 벤처캐피탈",
                                        "url":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwVFdVc1Fqd0g2SkxRclp1QTlsV0VCSk9FaWhmNXlkSXFWM1pwUVN3Tko1YnltcHFpSW5lUmtUcjJiOFZ0VEVObW5jZU1yMHZ1OVE?oc=5",
                                        "source":  "더나은미래",
@@ -957,25 +957,23 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
-                                       "title":  "Hut 8, 18년간 72억 달러 규모의 AI 데이터센터 임대 계약",
-                                       "title_en":  "Hut 8 Lands $7.2B AI Data Center Lease Spanning 18 Years",
-                                       "url":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQk5IZFFMbFpUSFFKLUItNWZTX0xELW1rbnl5NUo2OE1adVdOMi00UzM2UFpSc1NMcm9QRlZTRWdzZHpRZnFjWFZlMno0Q191S1VOWjNnaG9RZVRtcTJ0NHJEbjF6Tk5OYWhPNmVicl82SWFXcC1hUEJhdXNuT29Yb2ZaYXhDSXhKQlFjTElqQ3RFU3ktcnl3TTgwVEhxYXhsekI0?oc=5",
-                                       "source":  "Bitcoin Foundation",
-                                       "published":  "2026-12-01T16:15:34Z",
-                                       "intl":  true
+                                       "title":  "경기도, 모듈형 AI 데이터센터 찾아 AI 인프라 지원 방안 논의",
+                                       "url":  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbkNVemlySWY1d3hNV1ZOM1A5dEJuWnhiMUJ5aXIzMXY2RzVLcG92VUNSamVGdFNRTnVaWWItaGRTekdqYW4xVkl2b0N3eXRNR2UzZkZxSXVKa3oyRFlzODl3RURwLWw4N3g4a0FHX3cyT2YxeDUzZGhDU3FPYTlwbzVZWVY?oc=5",
+                                       "source":  "경기도뉴스포털",
+                                       "published":  "2026-11-30T22:00:00Z"
                                    },
                                    {
-                                       "title":  "스페이스X, 위성 100만기로 우주 AI 데이터센터 구축… 美 FCC 승인",
-                                       "url":  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfN2ZaYUVDR05xNTZVbGx2OWJZSWpibHNkbVZQbFJqOU95dDVyM3FHdGlmZFFGNElnYlA2NlFmMV9IUTRENE9ORDRyLWtHdw?oc=5",
-                                       "source":  "전자신문",
-                                       "published":  "2026-11-26T05:04:56Z"
+                                       "title":  "동해에 1.2GW AI 데이터센터 첫 삽…2029년 가동 목표",
+                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxSFdQN09ka0ZKYVp4bnhCaEVRV0twTG5zc0F0ZWNKQ3psRGJUSmFSWFQwejVHVGE3Nl83dEw5NU9EdzgyX21zbzRvdmZlRXpYYmxWX1NLRldjUjVkci1iMUFQWHJyeVZIZmpodA?oc=5",
+                                       "source":  "대한민국 정책브리핑",
+                                       "published":  "2026-11-30T08:59:05Z"
                                    },
                                    {
-                                       "title":  "그리드가 중단되기 전에 데이터센터 전력 변동이 얼마나 멀리 갈 수 있습니까?",
-                                       "title_en":  "How Far Can Data Center Power Swings Go Before Grids Snap",
-                                       "url":  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxMTZQOHZrdno5RHFScVJtYXBjcEdNVlVFb0J1LTVzMEs5RTdidTZqNWxLZmd3WnpmRjdxMm8xZDhHNVNUQW9HY2ZUMktVaXR4M0dkZHRDazhNZ3duY3hjWWNMS1lCQQ?oc=5",
-                                       "source":  "IEEE Spectrum",
-                                       "published":  "2026-11-24T13:03:18Z",
+                                       "title":  "AI 데이터센터 붐으로 미국 전역의 건설 노동력 부담",
+                                       "title_en":  "AI data center boom strains construction labor across the U.S.",
+                                       "url":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+                                       "source":  "CNBC",
+                                       "published":  "2026-11-28T14:00:01Z",
                                        "intl":  true
                                    },
                                    {
@@ -991,6 +989,20 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-23T02:26:41Z"
                                    },
                                    {
+                                       "title":  "\u0027타이밍 불일치\u0027: 데이터센터 전력 수요는 매년 19% 증가하고 있습니다. 그리드는 2% 성장하고 있다",
+                                       "title_en":  "A ‘mismatch in timing’: Data center power demand is growing 19% a year. The grid is growing 2%",
+                                       "url":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZnBhS29uX2hUdC1qZFNPNm95bXYyR3FKTTI3MDlpekltUFNUN2dNMW9walJCbTVLeXluQ0NIaHBhOE83d014UzR6cmN6VnFmMUNwUFFVM01nMzFvQWlwTVp3Ri1pdGllU1I2VXhteUxkbUFpSUE?oc=5",
+                                       "source":  "Fortune",
+                                       "published":  "2026-11-22T16:34:00Z",
+                                       "intl":  true
+                                   },
+                                   {
+                                       "title":  "AI 데이터센터 구축 빨라진다…인허가 일괄처리·평가 특례 마련",
+                                       "url":  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JallUQmlaUGd4bXVKRS1mMVVmaTlQcWxGMmsxeG8wWHhoQUxENkViUFJxZXhzcnRyOHBUcWFrM2o5bUpvSmJBclJDdW1Fb2RveGlnNVdkYmhtMVk0WHlKbUVKVXd4SHlGN1phUQ?oc=5",
+                                       "source":  "대한민국 정책브리핑",
+                                       "published":  "2026-11-20T08:00:00Z"
+                                   },
+                                   {
                                        "title":  "美 하이퍼스케일 데이터센터 전력 소비, 칠레 국가 전체 사용량 육박",
                                        "url":  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UdzdhTjFqOHRPdXNDTUtvbVlsalhra2RwYlFTUXZSVEo2TjRIaUlVVTdYS3NkRUdiZXhtNlpjV2xxMXBMMjlyU3plNTZacURXRFBaYkxKSERPeUlNbXpFd3d4VQ?oc=5",
                                        "source":  "더구루",
@@ -1003,15 +1015,7 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-19T08:00:00Z"
                                    },
                                    {
-                                       "title":  "Elon Musk의 SpaceXAI는 미시시피 AI 데이터센터에서 화학 물질 유출로 인해 최대 6,000갤런의 프로필렌 글리콜 열전달 유체가 손실되었으며 환경 기관은 주민들에게 위협이 되지 않는다고 밝혔습니다.",
-                                       "title_en":  "Elon Musk’s SpaceXAI suffers chemical spill at Mississippi AI data center — up to 6,000 gallons of propylene glycol heat transfer fluid lost, environment agency says no threat to residents",
-                                       "url":  "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZ1VEeEVXR1Q4WFZKaUpUSUZ4enFaTV9PVzRxNVhVemMxNWZNUDl4NTBQRW5lQ3R1RnNkeXVXdEhaZEkwLVE5YklDSl9qZnlZakJ2dUNZdVRMYTA3NDc0RTNEeUdTU1ZkRGVUWDYwaTZ0X01PbGU3ekxLZTUxLXNERnhqUkMzNVhNY2JBWnlTc2kwNGpGNnlXb1F2SWhSYkVndjZWU2JXUC16NWQ0VzlLMWRwMTdKb0RTOGVaRHJvV2c3Q3dxT0xtZkRvLXpEZDlRaE92LXJsUFZLOUJlYjU1czFQYThEZWdXa1diRVZ3aUJWQy0wcHlIeHVJWC1wNXd1WEVKaHJ3UHRGNHhWanNBZlVwVzdVeU5EZEcyaWxvMk9GWW1hblRSMXJGanRwN01VRk1MdjZTV2hmbDRZT0c5bmEyamJjeU9zaHY1VlEwOTMwVHFhcGxhNFVEcjI?oc=5",
-                                       "source":  "Tom\u0027s Hardware",
-                                       "published":  "2026-11-18T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
-                                       "title":  "Vertiv의 빅 AI 데이터센터 성능 혁신으로 현재 재고를 절약할 수 없는 이유",
+                                       "title":  "Vertiv의 빅 AI 데이터센터 성능 혁신이 현재 재고를 절약할 수 없는 이유",
                                        "title_en":  "Why Vertiv’s Big AI Data Center Power Breakthrough Couldn’t Save the Stock Today",
                                        "url":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFpmbUxqdnpWYVN1N2xudExRaVdDN3NWWmt5UTl3N212dkV6X29iX2VOdXFod2swLXhaWUVPaXpfclpUYjRWbVZQY2xiOHBuWU40eW5ueXI5U2lRWFJGZnd6MzVrb2hoRk8xNEphcHJDRFJEOHdvYTIwTDVySE1veWYyUzN4aUdoZE1zUnMzVQ?oc=5",
                                        "source":  "Barron\u0027s",
@@ -1019,16 +1023,20 @@ window.DASHBOARD_DATA = {
                                        "intl":  true
                                    },
                                    {
-                                       "title":  "엔비디아 투자 유치 국내 AI 업계도 ’예의주시’",
-                                       "url":  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbWdxOXoycXIyUDF0SXZaMWxjSTAyd2hfZG5IWndhck1sQ2ZuNzJRWUtPSVdmRDlrNXBvVFlZUEVwaUVfR1dmRUJPYTFFempIU2NmOUVQSTh2aWh6YjlPcVd6RnFjSTA?oc=5",
-                                       "source":  "연합뉴스TV",
-                                       "published":  "2026-11-13T08:00:00Z"
+                                       "title":  "데이터센터 전원 공급 장치 격차로 인해 가스 파이프라인과 유틸리티에 초점이 맞춰졌습니다.",
+                                       "title_en":  "Data Center Power Supply Gap Puts Gas Pipelines and Utilities in Focus",
+                                       "url":  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWdEa09xN1hKQURyVWJVZi1aM2YxVjc4N3U5cE0yREY5Uno2UW1YbnZpdnJhU1JKYXhOb3NxTDg5cXlyYXdNVlF4ZzNRU2pjZURRUGFHY2lmbTZQOXlxS1NDMFRGdl8wdi1sUXhtWmFxTnhTYjlZN0d0VklRSUlXVmtMS0x5S25uWDV6Sm5LbWZ3RldpRVhtLWx5NXM5c1E2RzAyRUlQZ28yNWFwTVE?oc=5",
+                                       "source":  "StoneX",
+                                       "published":  "2026-11-13T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
-                                       "title":  "엘리스그룹, \u0027B300\u0027 기반 AI 데이터센터 베타 서비스 개시",
-                                       "url":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IOWpDSmJPaFozVV9TbERKVW9TWGh4TFZCVTB3ZHVZZm5BSnVnQXJHVzdYaHFjM0Z4VVdLT0RUTEtGZUdxZU5vbmxtZmRLQWt1VjI2UF9NTHdvLWFCbURGZ29NTnVFVjFXZVE?oc=5",
-                                       "source":  "AI타임스",
-                                       "published":  "2026-11-13T08:00:00Z"
+                                       "title":  "많은 미국인들이 저항하는 동안 중국은 AI 데이터센터 붐을 받아들입니다.",
+                                       "title_en":  "While many Americans resist, China embraces AI data center boom",
+                                       "url":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0t3Q2lnOXN3bGN2TkJlS0psQS1yYVhFU1NCTnNSX1c0UDIwUnpRdmRlb25lWkxoNkw2UUxvR2NsZDJuTVNmMnkwWEpyZFh3Rko2ak5RLU1vcWlGSHpfSXY4MmhTVmNXVTBBdndZQWpNQmVNangyaXo2OGc1MmlWWGJwb01CU3M5aVNNRzZwSlJtQQ?oc=5",
+                                       "source":  "CBS News",
+                                       "published":  "2026-11-12T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "이 대통령, 충청권 392조원 메가프로젝트 본격화…AI·반도체 투자에 중소기업 참여 확대",
@@ -1037,18 +1045,10 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-12T08:00:00Z"
                                    },
                                    {
-                                       "title":  "AI 데이터센터 몰리는 구미·포항…추가 유치, 전력·용수가 관건",
-                                       "url":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zbE5qQlB0ZTBQSDlXQmZfT2EtRUcwUl9SQ3Y1ZkRUc2EwRU5oRmlkUWc5dE94ckZ0b0VpdFI1bERSY09xbHZHeTFMUExJYXdJT1JNMS1LWlVVWUHSAWBBVV95cUxQdGpnQlNBUmFzWW5PVnE4bDJiVHdTeExyOVlsSVphTzRabmJib0wxWXBBcFBkR1d6SXpoUGhCc0loLUJ0RFVlWUsyWjFBLWRXekl4bVFDXzQ2cy03VUwxbHg?oc=5",
-                                       "source":  "연합뉴스",
-                                       "published":  "2026-11-11T08:00:00Z"
-                                   },
-                                   {
-                                       "title":  "SoftBank와 Grab은 말레이시아에 18억 5천만 달러 규모의 AI 인프라 투자를 계획하고 있습니다.",
-                                       "title_en":  "SoftBank and Grab plan $1.85 bn AI infrastructure investment in Malaysia",
-                                       "url":  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmVmRDhYR1UxdEdsRmdOaFBvcWFDNEg1U2otbVhBaDR6bzhDQkthQW9qS3VrZUNZOEE3OERNazM5Yk5XdkF3UFB0cWx2ZVd0WlpjUTU4U1ZKRnNDNHdyN2YxRFRmalc2OU1LNkpPWWN4Y2xBZWthdEtCOUF0QTJNRmQ3Y2dXMlVWTWxuV2p3?oc=5",
-                                       "source":  "Beinsure",
-                                       "published":  "2026-11-10T08:00:00Z",
-                                       "intl":  true
+                                       "title":  "[AI 브리프] 업스테이지, 시리즈C 2차 라운드서 엔비디아 투자 유치",
+                                       "url":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZRGt0Q3hWSWVGZ2ZySjNaTzNVVS1Lb2UwRkt1VkljZTBLaTRDU09OeGRpZDRCTE9hOS1aWThlTUdYZFE5S2w3WHVJUXFlZWxOalJtaURtc1JWeW5RamtCQmtFZ0tqdHFJ?oc=5",
+                                       "source":  "아이티데일리",
+                                       "published":  "2026-11-09T08:00:00Z"
                                    },
                                    {
                                        "title":  "[KHARN칸] [DC코리아 2026] AI 데이터센터 전력인프라 전환 본격화",
@@ -1057,24 +1057,24 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-08T08:00:00Z"
                                    },
                                    {
-                                       "title":  "터키는 AI 인프라 투자에 100억 달러를 목표로 하고 있습니다.",
-                                       "title_en":  "Türkiye targets $10 bln in AI infrastructure investment",
-                                       "url":  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hpZjE3WUl6N2JKUlV4alpndjFYU09yRzN3bHNjWUlYbnN0TjZHd0lUeUZ6dXJybXBrTks0QXFFUTN4ellDSnlUWlViYmxvLWJVSmFfeXk1ek1XMjBSZHo4U1FGLUlNRGhTZl9LVFc1VjFMaHJ5Zm5fUUxFaElGX0ExeUFqRWlhWVNjT3JudE03eFNiMEdLU0tNWQ?oc=5",
-                                       "source":  "Hürriyet Daily News",
-                                       "published":  "2026-11-07T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
                                        "title":  "오픈AI CFO \"중간선거 결과와 관계없이 데이터센터 투자 계속할 것\"",
                                        "url":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pZmZWcVk3RXd6SFlLR090cDc0Mks4anFtbXVManpJd0xBY0pZbVhXdlJJOUdwU1pRWU94d1pZWkMxb1N3UlBGV2NFNjVkbVZEUEFDTWdWdWgycGI4MUR5cFVjc0RNbGFoY1E?oc=5",
                                        "source":  "AI타임스",
                                        "published":  "2026-11-07T08:00:00Z"
                                    },
                                    {
-                                       "title":  "AI 데이터센터 투자에 경고등…ING, 5억 달러 대출채권 매각 추진·오라클 스타게이트 전력 공급 차질",
-                                       "url":  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRckc0eDBGNnV6RDEtSTNYSG5aVnZ5Z0N1cUlFNmtSUnpnWXpiTmpZc3dDQ0h1eDdRcXJPa3Y5djhwSVROS2RqLU1rZWtpdTJVc1I0U1NlRF9JLXJfNGJ3bXp1MFJBLVU?oc=5",
-                                       "source":  "인공지능신문",
-                                       "published":  "2026-11-06T08:00:00Z"
+                                       "title":  "“한국, AI 데이터센터 투자 매력도 낮아…전력·인허가 개선 필요”",
+                                       "url":  "https://news.google.com/rss/articles/CBMickFVX3lxTE83ckJzc0s5M3kyRUpQMUlDcm4zY195UmV0QkhNRTNYdk9PWC1mMm9aNG4zYXdMQXhJeEpPU19raXRVbmktTGhTSTlVeU1QTWhDNVpEYkw4QWN4Z3VpWWJUbGtiOFlfMnFpV3R0eUFmM1JDUQ?oc=5",
+                                       "source":  "마켓인",
+                                       "published":  "2026-11-05T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "GPU 가속 분석을 통해 AI 인프라 투자로 더 많은 성과를 거둘 수 있습니다.",
+                                       "title_en":  "Your AI infrastructure investment can do more with GPU-accelerated analytics",
+                                       "url":  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWFsSEVqSFVHT053MXg3UlVWaXg2M2tGcjZyLUJWZF9SeVpVVl9sT2VhX1FESTItcjBVUndCVHZrMmgydzRReEZJNDRmWDBYVGVMdlBkUUFzaC1jZmczWkJ1RzJLcXRRVTA1NGE4N2VUbm5ydGxOOVFZbWhtR09FY0ZIbEIwNTg4cy1icm5OdUZXOGFvUGV5T1RXbnRacWxZV2NlVW9hSk41d1lRZnJCWg?oc=5",
+                                       "source":  "IBM",
+                                       "published":  "2026-11-03T08:00:00Z",
+                                       "intl":  true
                                    }
                                ]
                  },
@@ -1086,26 +1086,10 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
-                                       "title":  "목록: 앨라배마의 상업용 부동산 회사 2026",
-                                       "title_en":  "List: Alabama’s Commercial Real Estate Firms 2026",
-                                       "url":  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMWlyWF8zOVc5V3h1UHhPYTJDOFRKRjJQZG84QzdNdEZrclV0R1U3UUcyay0tcjdHcEFaM0dBZ21EUENXenBRd0p0QXR1S3hkYzd2UmRxUVRWYV94bUt2OHZ4YW01eXR4c2U5VEtNQlVkZXhYbzJpNGhnaVBVcVB1N0V3?oc=5",
-                                       "source":  "Business Alabama Magazine",
-                                       "published":  "2026-12-01T14:55:05Z",
-                                       "intl":  true
-                                   },
-                                   {
                                        "title":  "[투자] 팟닷, 롯데 에코 스마트 시티 투티엠 참여…베트남 대형 부동산 M\u0026A의 새로운 모델 제시",
                                        "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UbndHUkU3aFo2bHFtYzZrTWF0a3A1SWFwYkRrTnN5UEhiMlJLV19JMXhrWWhJbV8zUUFvX21XQlQ2dUNoMThBTnAxUS1PRktYallQNkpMaHFuWjZiSDdqSGNMNXBUQ2JjVHRoM2F5TTQ?oc=5",
                                        "source":  "굿모닝베트남미디어",
                                        "published":  "2026-12-01T03:25:50Z"
-                                   },
-                                   {
-                                       "title":  "차세대 데이터센터 부동산: EPC 및 산업 단지",
-                                       "title_en":  "Next-Gen Data Center Real Estate: EPC and Industrial Parks",
-                                       "url":  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlcxQVV3WXIwQk9lVUNSY2hhVlR5ai1PemVHb1I5UW93c1NOeEdBOVZRX2FycGpXdUlfUzE1WWxkUFRWWE1ESW9ZRm5oZ1doS0tZLTM2VUFpWFNuNjE2ZDJmWTY5TUhQQkg3c1lEa2IxaFNfYlVJeEI5S1VibHpxRkJSZmNfTFNvR18wOXJYSmsxMUVFSlNtYVc5QXNWdThoRWxwbXlB?oc=5",
-                                       "source":  "Mexico Business News",
-                                       "published":  "2026-11-25T17:23:05Z",
-                                       "intl":  true
                                    },
                                    {
                                        "title":  "금리 인상으로 인해 10월 상업용 부동산 활동이 14% 감소했습니다.",
@@ -1122,10 +1106,18 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-23T08:00:00Z"
                                    },
                                    {
-                                       "title":  "금융권 해외 부동산 투자 줄었지만…기한이익상실 5600억 늘어 - 머니투데이",
-                                       "url":  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbGFRV3k0NUkzUUlkcnZrV2lWbEpYV2NCQ3d5WUF4SWVRUVZzOGlVQ0dnZll1UXdLRVZPMG5TZDBIblFQZDE3U1dfbmt4VEtiUjM3TmlLUzhmV014QzhETk1RRHBlUzZUVm1Z0gFwQVVfeXFMTzdwTHhzSTNLWFNEdk1HVEZoVEE4cjYxQWRVMVFacXFlVkxGUTJ1RjJhNG1kVlAwTEh0cVJwdGd3TVpkbGxQWVNiWWRDUmgzU1pHTlhHSGt1U1NCdllhN3lIem82bzlEQjFyNnBZbTdWZQ?oc=5",
-                                       "source":  "머니투데이",
-                                       "published":  "2026-11-19T08:00:00Z"
+                                       "title":  "보험사 해외부동산 투자 30.8조…금융권 전체의 55%",
+                                       "url":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xOTNKeWs2cjZRWW9WamZrLW5lNGROT00yMjVqWTdlNGpuMjhDV0ExWmZ6TzRZNXY4YVhRcDRDalptYmVnWWpGY3hMU3UtQW9OZ2RUVEFnX3dvcGdsZXJ1elpJMWNENUxi?oc=5",
+                                       "source":  "보험매일",
+                                       "published":  "2026-11-21T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "뉴스 | 애버딘, 6억 7,500만 파운드 규모의 부동산 펀드 합병 완료",
+                                       "title_en":  "News | Aberdeen completes £675 million real estate fund merger",
+                                       "url":  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmRtVnk4LTMxSGNqV3UtdGVMeWlFZF9MYXZrTXlqS0ZuaE9ReVdpdG9KZ0NpVDhwRlloOU94UmkzUUxacFRSaFl2Rk9IaE13NkY3VElXWXNnd3V5MVZSeDRBTlRDT2F4dm0taXVUYjRva2pUcHQxYWhvb1doUUk3ZkhNa3RPSXNZM1dEWnZoWlZRMHU0NkhBTGVPUQ?oc=5",
+                                       "source":  "CoStar",
+                                       "published":  "2026-11-20T08:00:00Z",
+                                       "intl":  true
                                    },
                                    {
                                        "title":  "해외부동산 투자 줄었는데… 채무불이행은 2.6조 돌파",
@@ -1134,10 +1126,10 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-19T08:00:00Z"
                                    },
                                    {
-                                       "title":  "해외 부동산 투자 30.8조원 쥔 보험사…금융권의 55.4%, 북미에 63.6% 집중",
-                                       "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CcW9ZVWwxTFpjSDBsOHBDQ0VxZGpFb1QwS0I1dEVXbUtOMk10eE9HWFhXMElQRGkyZU5lR0locF9WYkVuOGNIN0ExUEhtUW42NFJKbDJLOTVxcUxLUTlzM0M1WV9maVVfWXh2VTM4cw?oc=5",
-                                       "source":  "보험저널",
-                                       "published":  "2026-11-19T02:22:54Z"
+                                       "title":  "금융권 해외 부동산 투자 줄었지만…기한이익상실 5600억 늘어 - 머니투데이",
+                                       "url":  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JbGFRV3k0NUkzUUlkcnZrV2lWbEpYV2NCQ3d5WUF4SWVRUVZzOGlVQ0dnZll1UXdLRVZPMG5TZDBIblFQZDE3U1dfbmt4VEtiUjM3TmlLUzhmV014QzhETk1RRHBlUzZUVm1Z0gFwQVVfeXFMTzdwTHhzSTNLWFNEdk1HVEZoVEE4cjYxQWRVMVFacXFlVkxGUTJ1RjJhNG1kVlAwTEh0cVJwdGd3TVpkbGxQWVNiWWRDUmgzU1pHTlhHSGt1U1NCdllhN3lIem82bzlEQjFyNnBZbTdWZQ?oc=5",
+                                       "source":  "머니투데이",
+                                       "published":  "2026-11-19T08:00:00Z"
                                    },
                                    {
                                        "title":  "금융권 해외부동산 투자 55.6조로 감소…부실우려 규모는 증가",
@@ -1146,15 +1138,7 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-19T00:43:58Z"
                                    },
                                    {
-                                       "title":  "그린 라벨을 넘어서: ESG가 부동산 투자를 변화시키는 방법",
-                                       "title_en":  "Beyond the Green Label: How ESG Is Changing Property Investment",
-                                       "url":  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDNvaW5IYnNhVE96V0ZJWVdScFRIc3ZJaFE3eURCN1ZUZGhycW55MndhVk44SkpWN3FLTUx3Sjl6Qjd6SXRwRG9mRG0wX0tKVGNOQTVsaERCQU9FSkpvdDEwM3g2clZQRTRZNndqd1pJRng2bS1yUlA5NDJPQ0VRY05oTWx0Znh3LWhNcg?oc=5",
-                                       "source":  "Impakter",
-                                       "published":  "2026-11-19T00:10:42Z",
-                                       "intl":  true
-                                   },
-                                   {
-                                       "title":  "Feds, 인기 PNW, 포틀랜드 브랜드와 연계된 1억 6600만 달러 규모의 Sortis 부동산 펀드 조사",
+                                       "title":  "Fed, 인기 PNW, 포틀랜드 브랜드와 연계된 1억 6600만 달러 규모의 Sortis 부동산 펀드 조사",
                                        "title_en":  "Feds probe $166M Sortis real estate fund tied to popular PNW, Portland brands",
                                        "url":  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWDJHeHVXX3RMS1l3N1FubTZRUDFScG82MWFlYmluNjFlNHkzem1CMkpWQVA5bmdBMEl6M2YycTktTVozVG5weDdBaU9OWUR0TWZNVk9XaGlUVEpSZ1pUMjhtbnFBOEI4LXppb0Jma3JHb0NiRDVES2h5ZDNDMFVIclluU0VOMFRZblA1MndsWXhFTnZhMEg4ek44YlI0MGQ4RTB4UnZqVGhlWG5tOTRSTkhHZkYwLWdLejZuNG9lM3VZZ9IB1gFBVV95cUxOSHVjSUxKN1RxdExsTzdyN0U3emhBeWdVOUtDd1kxZ2dtdU9MMEUwWE9BRWJGT2xoSURtbE13TWhNNjZ2bUEycndSa3kwTnMxSXJURnkwa3lFdnZIM0RlZkt6aHVuZ0hxSVluaXd4Z0E3QTZaWlB5ejRQMGF6bV9jdGphM1A3eE9EUVBvMmFuUzViYUQ2MlVNTzJvcFFQX2RMa2NvdURjMzFUZEdoNWx3dUdGd2lNTEg5Ul9EQjk3ZTYyU2tLWHdOcTFnUG5WUkYzMGtoeE9n?oc=5",
                                        "source":  "OregonLive.com",
@@ -1186,10 +1170,24 @@ window.DASHBOARD_DATA = {
                                        "published":  "2026-11-09T08:00:00Z"
                                    },
                                    {
+                                       "title":  "26년 3분기 미국 오피스 시장 상황 및 동향",
+                                       "title_en":  "3Q26 U.S. Office Market Conditions \u0026 Trends",
+                                       "url":  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUdnRWc2dm5kdUUwcmlnY0czZWR0Mlc0Nm5ST2EtUVdLWUphcm93Qi1QYjVHbFdNQVFlSjFSVHhNS0ZvdUE4YVIwdHh0YzQ5TjlMNV9OWTAxelhvV214SFIzTXFfZWhBa3hUOGs4ZEJPNUpCSUpjWklqc24wMlEybzZ2OUJiSURISDRfZg?oc=5",
+                                       "source":  "Newmark",
+                                       "published":  "2026-11-09T08:00:00Z",
+                                       "intl":  true
+                                   },
+                                   {
                                        "title":  "\"화장품 넘어 호텔 메뉴까지\"…달바글로벌, 日 특급호텔 이색 공략",
                                        "url":  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubkJLVTVEcTNiY2JDUXlqaXNPdkdEaVdMV25fb3JVRFR3QkFZaW5SNWY0dXNFTDl2MEExaGluYUNNVEZYU0JBVEJOeUVZaFNPRzltNjhDTjk0bWUwNXpWREstWVg?oc=5",
                                        "source":  "뉴스1",
                                        "published":  "2026-11-08T08:00:00Z"
+                                   },
+                                   {
+                                       "title":  "청도고, 일본 리츠메이칸 모리야마 고교와 국제교류",
+                                       "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TTF9BNVlYX0p6Y1VrVGl4d1NwdXU3X2E4MXNBWGZfSHFueGFONE5sOEtTRDVRa1BsdlpDd3ZWSzVZY3cxUHdVeUpfc0twajM1Nkc0WlBTQ0t4QQ?oc=5",
+                                       "source":  "경북매일",
+                                       "published":  "2026-11-03T08:00:00Z"
                                    },
                                    {
                                        "title":  "Logistics Property Company, 2,900만 달러에 Joliet 부동산 인수",
@@ -1200,10 +1198,12 @@ window.DASHBOARD_DATA = {
                                        "intl":  true
                                    },
                                    {
-                                       "title":  "청도고, 일본 리츠메이칸 모리야마 고교와 국제교류",
-                                       "url":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TTF9BNVlYX0p6Y1VrVGl4d1NwdXU3X2E4MXNBWGZfSHFueGFONE5sOEtTRDVRa1BsdlpDd3ZWSzVZY3cxUHdVeUpfc0twajM1Nkc0WlBTQ0t4QQ?oc=5",
-                                       "source":  "경북매일",
-                                       "published":  "2026-11-03T08:00:00Z"
+                                       "title":  "시애틀, 프라임 오피스 공석 패턴 깨기",
+                                       "title_en":  "Seattle Breaks the Prime Office Vacancy Pattern",
+                                       "url":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFZxajNJYWZuVGFYXzdhTDlNR0lOMWJjQTd5UktiZU8yQnU2MlQwRzUwRkhxOFc3blc1X0tRSU1vQ0UzdFRfcGpjZlBWcS1MQzA5Z1hMa3J2NFRUVHloa2R2eFlVQWpheTNMQnZWQVJzQmFqcDRhYzFYM00wSWFzWS12NHhJQQ?oc=5",
+                                       "source":  "Globest",
+                                       "published":  "2026-11-02T08:00:00Z",
+                                       "intl":  true
                                    }
                                ]
                  },
@@ -1219,7 +1219,15 @@ window.DASHBOARD_DATA = {
                                        "title_en":  "Govt targets July 2027 bids for Islamabad airport, Karachi and Lahore to follow",
                                        "url":  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2QtWWdmV254dXh2S2l4S3ktY1dLOUQ1Ujh5ZnpaeG43YzdTR0h1SHgyYXY1Zy1uTVJGRUNzRmg2VGdjaTRtMjJJWl9yWDdHVDdhRERtWFVTb0NfaWNoa21FTG1Kd1Q3M1A5UnZ6MHd0ZUxHYlJWQXl2Q196S2Q0VF9Wek5tbmRmSk5qT212MVZnTDF2MUtiWm5xWi1sbFpseklGeVZzN180bXZ5X3l3ZVVLa3d1ZFE4VlVzcldMaw?oc=5",
                                        "source":  "Pakistan Today",
-                                       "published":  "2026-12-01T20:35:03Z",
+                                       "published":  "2026-12-01T20:35:46Z",
+                                       "intl":  true
+                                   },
+                                   {
+                                       "title":  "산업 및 인프라 펀드 투자 (TSE:3249) 현금흐름이 안정적으로 유지되어 주가가 합리적으로 보임",
+                                       "title_en":  "Industrial \u0026 Infrastructure Fund Investment (TSE:3249) Stock Looks Reasonable As Cash Flow Holds Steady",
+                                       "url":  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWxicE1MNllCcVR6ZnBpQ1VDRk9CVGZxM0ZudGdlc1dleUUyS0Rackh2ZlozeVZtUHRnMHlCd3c2MUh2dkhaLUFxTEdlOVczWHZEMktNTWtNdE9qOVRjaUtsNHhfa1FyT1RSbXRPTGQ5djExTXlpSi11ckhXS2RpWl9JeDBibTBxNFFYcEU2cW94aDgyLWJIQWtqc05xbVI3T1I1NHY4Q3hpYmQ2Q213?oc=5",
+                                       "source":  "Yahoo Finance",
+                                       "published":  "2026-11-26T12:15:10Z",
                                        "intl":  true
                                    },
                                    {
@@ -1228,6 +1236,14 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmpQQVdqRTFyNlZSVVFsZG8yNGJ5WWRaOU1ZRXJXQkJJM05GaXY5ZUpQTndMVVljNXNpYUJDUmF1T3hQcWkzNi1udWc4c3pMV3F6RFk1dUctcG5jOFlRcUJDMV9IM2hBdV9KbUJqSmJVa1lXS19LTUVJcUg3alFNWl9RREgwRUVrRU9LSkFoRGZJUWpxLVB1bzlldWE4VDRHRmczZVBMbXFiYlRVSHQ2S293M1JnZUNMSTdZdEVKTVpMXzA?oc=5",
                                        "source":  "Reuters",
                                        "published":  "2026-11-20T08:00:00Z",
+                                       "intl":  true
+                                   },
+                                   {
+                                       "title":  "Reinova 데뷔 에너지 전환 펀드가 첫 마감에서 4억 달러에 도달",
+                                       "title_en":  "Reinova debut energy transition fund reaches $400m at first close",
+                                       "url":  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlQxRTlPYjZmUUJwVzluTEgxOWhzRHg4VGlBdmcydnNFdkR2dlpNVW1mZUpwVklSVEZOUkNmQy1UWktsQTliTmN1RW1OcmhqVGZTNXM2cllRTGYtckRDTEJPOTVONDBDZ3FOWlU1UGFqcG5FYjZodDdjX2RuejhLTWN3Tl9iY1Fnd2t6T2o2LXlWT2FHc2labi1TYUo4b0sz?oc=5",
+                                       "source":  "New Private Markets",
+                                       "published":  "2026-11-12T08:00:00Z",
                                        "intl":  true
                                    },
                                    {
@@ -1250,22 +1266,6 @@ window.DASHBOARD_DATA = {
                                        "url":  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTd4b2dRb3c3YjhUOUFPX0VaRDZ4TlRMV2Nwd0xSRlNlUkt4ZEhsR09hU2JzT1dUcHF4OXV1cTIzQmltOTdkY2RKczVJS2ZWb2xCRGxkOTg0dFNNdElCYTJ3bkxzaVRoQlRzOWdmUkxIeDZwRnJyS3FTcmZ2MTBMVTFJdERnZEI0OXBweTNiQTM2WXVGdFg5UlRHT2l3TEN3aFlodzRrbUcybWM2NVdqS2JOZFVGRW5EUWk5SnFGVXE2QlVzRUdRWlZB?oc=5",
                                        "source":  "The Guardian",
                                        "published":  "2026-11-11T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
-                                       "title":  "Duff \u0026 Phelps Utility and Infrastructure Fund Inc.는 배포 출처 공개 – 섹션 19(a) 공지",
-                                       "title_en":  "Duff \u0026 Phelps Utility and Infrastructure Fund Inc. Discloses Sources of Distribution – Section 19(a) Notice",
-                                       "url":  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcG5lb0dZSUV4OS1nMU9wN2tqdHduZm4zaHY1Q1dfZ2NzaTRSXzdnYnZHTUlqVEtEX1FmZV95SUdXWnNwakZGOXV3ei1ocklhald5WnBDRjdSLUR2YjdkRXlza0tMY3NFSU5EREhRczVETFAyU2k4VTdZMVlkZjl1NDV0WUJTVFRiWGNMVlp6X3dmNHNDcVNtT2JFclp5T3g0ME9laHJzaw?oc=5",
-                                       "source":  "Yahoo Finance",
-                                       "published":  "2026-11-09T08:00:00Z",
-                                       "intl":  true
-                                   },
-                                   {
-                                       "title":  "Brookfield Asset Management, 인프라 투자 덕분에 250억 달러 조달",
-                                       "title_en":  "Brookfield Asset Management Raises $25B Thanks to Infrastructure Investment",
-                                       "url":  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHpEd2FrbUNpQmV3dFo5VG1SNzFuaEltMFIxRlFMaXBoUzluNS1ZMGxOV2pLVmg3YlRteHNkeGZ3SnBnZVdBLXRtYWI0Y0ZrQi1FczRnSkFTZDF0eEl3TndqMUZWdGF3M09kLUktN29xTGIzWUdEV0NaTXhCa0xPUw?oc=5",
-                                       "source":  "Commercial Observer",
-                                       "published":  "2026-11-06T08:00:00Z",
                                        "intl":  true
                                    },
                                    {
@@ -1332,10 +1332,10 @@ window.DASHBOARD_DATA = {
                                        "intl":  true
                                    },
                                    {
-                                       "title":  "하나증권, 한·미·일·싱가포르 부동산 투자전략 공유…고액자산가 세미나",
-                                       "url":  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDd2NGWU54RlV5Y1hEamNkNExHU1A5MnJmUWFhdnE1S0hrZmdwZjN4WFcySDA5Nm1sX25WVEhNdExBMDRiaG83Y24yMGw5bTlDVkdnSnJ1WkdXQTVMcTRmYU91Z2c?oc=5",
-                                       "source":  "매일일보",
-                                       "published":  "2026-11-24T07:59:32Z"
+                                       "title":  "하나증권, 고액자산가 대상 글로벌 부동산 투자 세미나",
+                                       "url":  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uUEMyaUdQRGJ5aVFZZENhNUl1clBJdUJrUlFtbmwtdGFsS0xaMEZWUTFqYXVyUEF3YlVlNmVDVUtJV2dnVUltc1gyQ1RsOE1ZOXc1VVd0NlNUQy1Kb1U5QtIBeEFVX3lxTE92UUk3d3RobDN6cFZ0R05aU3k4MXM2N051cmxHdmxVQkJJZmE3QlJtTldrWnJxM2VMUEZDOGJub1BmdmlXbWpKdTZ2X0xuWFZjMUx2RC1rRUNNOExXbklYUXpTQU81ZHYwLUg3VklCbzdfRWN3bm5uag?oc=5",
+                                       "source":  "뉴시스",
+                                       "published":  "2026-11-24T07:37:15Z"
                                    },
                                    {
                                        "title":  "하나증권, 이지스자산운용·딜로이트 안진과 패밀리오피스 경쟁력 강화 협력",
@@ -1359,9 +1359,9 @@ window.DASHBOARD_DATA = {
                                    },
                                    {
                                        "title":  "이도에스테이트, 애비슨영과 \u0027맞손\u0027…국내 상업용 부동산 시장 진출",
-                                       "url":  "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuQ2E3Njlpa3pBOFVDWUc0UmlGYzBiYmk4U19vUFpRazE1MXRpTFlHa0FMSm1BSTJFUHFKaXpqWFVuUGxVUmc?oc=5",
-                                       "source":  "Daum",
-                                       "published":  "2026-11-15T08:00:00Z"
+                                       "url":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OQWh2RDJPWlN2T2NpWF9OMjFuUXh0em9WOUpIWjhJcmdhY2RWLXRIcll6S09OY2RVTXVRc2ZfUDM3REszblNoSzlyc0RydDVzRGU0SEpLTmhMd2JYcndpQXVPcFJMZTZK0gFsQVVfeXFMUHZzdTdaa0ZCblRRN1pzeWlzM1JFSy1zT2luNmdsWldjQ1lkOG1ic2JyX1pBWTNBOEU2YU1COTU1SmdsMzJEQmYxRjRZT21TZWF5QnlLdkhDMEVOeGFaNXhsVFNuNlJ2a1NRZERS?oc=5",
+                                       "source":  "블로터",
+                                       "published":  "2026-11-16T08:00:00Z"
                                    },
                                    {
                                        "title":  "서울 오피스 공실률 5.7%로 하락…거래액 7조4000억원",
@@ -1405,6 +1405,12 @@ window.DASHBOARD_DATA = {
                      "stale":  false,
                      "items":  [
                                    {
+                                       "title":  "성남시의회, 용인~성남 고속도로 민자사업 점검…최종성 대표의원, 주민 의견 반영한 대체노선 촉구",
+                                       "url":  "https://news.google.com/rss/articles/CBMib0FVX3lxTE05LUxlajBTeG5tTU1nWEgyVTBpVjNKdUZoaHJYWS1UM1h6cHpLRFNWM3JUUnljZlpaclhLNWNTRWRPVUFLcDNnRTdrUXZrUTlFODdPYVptaWROaHdLazRDZjZZc0FsXzUxUi13SHk4SQ?oc=5",
+                                       "source":  "월드장애인사랑뉴스",
+                                       "published":  "2026-12-02T00:02:33Z"
+                                   },
+                                   {
                                        "title":  "교통 인프라 건설 및 개선에 투자 자본을 우선적으로 배분해야 합니다.",
                                        "url":  "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHlkMHNQdjl4LW9LRV9iTnVMODZYYkFCLTgwX19YclJwcGxkV0RIZVJqUFlIZXI2Q05FbTNVQ1l3SWVmTjNMVDhFU0tWYUZaajc1ckg1TmI4ZFpNU085YThlTlh1SjktdEtpRENMY1lTWFBacHNKdW5fdWluOGswZFEyOXR1R2g2T2xBbnJPQUlMN3FqM2k4?oc=5",
                                        "source":  "Vietnam.vn",
@@ -1444,7 +1450,7 @@ window.DASHBOARD_DATA = {
                                        "title":  "박지형 “지방 민자사업, 성장산업 지원 분야로 넓히되 수익모델 충분히 검토해야”",
                                        "url":  "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV0JjNkRpdTBkNzZtWW1rdmh0VGI3WEhrTHUwYUtpY2g3Y25Ib3Z0czNlaHA1Qy1tMnZKZURvaXlubXY1QnR3WUZVUGpsTW9OTFlEOHVVTDI4LXdSZDZQX0JyWTNOcFRvNGJ5bGdZUXh4Zl9SVW1mVlJCa3NVZENpa0t0UXk4QWh5bFVMUUNwU0ZvTTRWZFdBY0o1RlZUdEp1dTV3el9qc09LQkNzU09Ua3lrWUlxS2lzOHVqUHZkUVF3N2t5SGpKZFBNOA?oc=5",
                                        "source":  "딜북뉴스",
-                                       "published":  "2026-11-20T08:00:00Z"
+                                       "published":  "2026-11-20T00:47:05Z"
                                    },
                                    {
                                        "title":  "3776억 ‘용인 그린에코파크 민자사업’ 주인찾기 개시",
